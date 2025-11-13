@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empereur_scene4</title>
+    <link rel="stylesheet" href="styles/e_s4.css">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <div class="scene_empereur_s4">
+
+        <div class="container_empereur_s4"></div>
+        <div id="es4_text" class="text_empereur_s4">
+            <p>Vous vous réveillez dans une petite chabre. Tu as dormi pendant des décennies. Veux-tu rester ?</p>
+        </div>
+
+        <div class="card_container_empereur_s4" style="--quantity: 2">
+                <!--Card initial selection-->
+                <div class="card_empereur_s4" style="--position: 0">
+                    <div class="card_inner_empereur_s4">
+                        <p>Partir</p>
+                        <img src="images/scene_2/Amoureux.png" alt="Amoureux">
+                    </div>
+                </div>
+
+                <div class="card_empereur_s4" style="--position: 1">
+                    <div class="card_inner_empereur_s4">
+                        <p>Rester</p>
+                        <img src="images/scene_2/Diable.png" alt="Diable">
+                    </div>
+                </div>
+
+                <!--card post selection-->
+                <div class="flip_card" style="--position: 0">
+                <input type="checkbox" id="c1" class="card_input">
+                <label for="c1" class="card_label">
+                    <div class="flip_card_inner">
+
+                        <div class="card_flip">
+
+                            <div class="card_front">
+                                <img src="images/scene_2/Amoureux.png" alt="SeaOfClouds_ASCII">
+                                <p class="cardTitle">Partir</p>
+                                <p class="clickHere">click card to flip</p>
+                            </div>
+                            <div class="card_back">
+                                <p>This card is not done.</p>
+                                <span><a href="pendu_scene5_Partir.html" id="Empereur_Compassion">Choisir cette carte</a></span>
+                            </div>
+
+                        </div>
+                    </div>
+                </label>
+            </div>
+
+            <div class="flip_card" style="--position: 1">
+                <input type="checkbox" id="c2" class="card_input">
+                <label for="c2" class="card_label">
+                    <div class="flip_card_inner">
+
+                        <div class="card_flip">
+
+                            <div class="card_front">
+                                <img src="images/scene_2/Diable.png" alt="LookingAtSomething_ASCII">
+                                <p class="cardTitle">Rester</p>
+                                <p class="clickHere">click card to flip</p>
+                            </div>
+                            <div class="card_back">
+                                <p>This card is done.</p>
+                                <span><a href="pendu_scene5_Rester.html" id="Empereur_Force">Choisir cette carte</a></span>
+                            </div>
+
+                        </div>
+                    </div>
+                </label>
+            </div>
+
+    </div>
+    <!--Background image-->
+    <div class="background_empereur_s4">
+        <img src="images/scene_4/pendu/bed.jpg" alt="BedRoom">
+    </div>
+    <script src="empereur_scene4.js"></script>
+    <script src="music.js" data-audio="son/calmMusique.mp3"></script>
+</body>
+</html>

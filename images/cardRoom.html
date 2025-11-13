@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CardRoom</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="banner">
+
+            <div class="card_container" style="--quantity: 4">
+
+                <!--
+                <div class="card" style="--position: 0">
+                    <div class="card_inner">
+                        <p>Amoureux</p>
+                        <img src="images/scene_2/Amoureux.png" alt="Amoureux">
+                    </div>
+                </div>
+                -->
+
+                <div class="card" style="--position: 1">
+                    <div class="card_inner">
+                        <p>Le Diable</p>
+                        <img src="images/scene_2/Diable.png" alt="Diable">
+                    </div>
+                </div>
+
+                <div class="card" style="--position: 2">
+                    <div class="card_inner">
+                        <p>Empereur</p>
+                        <img src="images/scene_2/Emperor.png" alt="Emperor">
+                    </div>
+                </div>
+
+                <div class="card" style="--position: 3">
+                    <div class="card_inner">
+                        <p>Pendu</p>
+                        <img src="images/scene_2/Pendu.png" alt="Pendu">
+                    </div>
+                </div>
+
+                <div class="card" style="--position: 4">
+                    <div class="card_inner">
+                        <p>Tempérence</p>
+                        <img src="images/scene_2/Tempérance.png" alt="Tempérance">
+                    </div>
+                </div>
+                
+            </div>
+
+
+            <!--
+            <div class="flip_card" style="--position: 0">
+                <input type="checkbox" id="c1" class="card_input">
+                <label for="c1" class="card_label">
+                    <div class="flip_card_inner">
+
+                        <div class="card_flip">
+
+                            <div class="card_front">
+                                <img src="images/scene_2/Amoureux.png" alt="SeaOfClouds_ASCII">
+                                <p class="cardTitle">Amoureux</p>
+                                <p class="clickHere">click card to flip</p>
+                            </div>
+                            <div class="card_back">
+                                <p>This card is not done.</p>
+                                <span><a>Choisir cette carte</a></span>
+                            </div>
+
+                        </div>
+                    </div>
+                </label>
+            </div>
+            -->
+
+            <div class="flip_card" style="--position: 1">
+                <input type="checkbox" id="c2" class="card_input">
+                <label for="c2" class="card_label">
+                    <div class="flip_card_inner">
+
+                        <div class="card_flip">
+
+                            <div class="card_front">
+                                <img src="images/scene_2/Diable.png" alt="LookingAtSomething_ASCII">
+                                <p class="cardTitle">Le Diable</p>
+                                <p class="clickHere">click card to flip</p>
+                            </div>
+                            <div class="card_back">
+                                <p>This card is done.</p>
+                                <span><a href="diable.html" id="diable_a">Choisir cette carte</a></span>
+                            </div>
+
+                        </div>
+                    </div>
+                </label>
+            </div>
+
+            <div class="flip_card" style="--position: 2">
+                <input type="checkbox" id="c3" class="card_input">
+                <label for="c3" class="card_label">
+                    <div class="flip_card_inner">
+
+                        <div class="card_flip">
+
+                            <div class="card_front">
+                                <img src="images/scene_2/Emperor.png" alt="Moon_ASCII">
+                                <p class="cardTitle">Empereur</p>
+                                <p class="clickHere">click card to flip</p>
+                            </div>
+                            <div class="card_back">
+                                <p>This card is done.</p>
+                                <span><a href="empereur.html" id="empereur_a">Choisir cette carte</a></span>
+                            </div>
+
+                        </div>
+                    </div>
+                </label>
+            </div>
+
+            <div class="flip_card" style="--position: 3">
+                <input type="checkbox" id="c4" class="card_input">
+                <label for="c4" class="card_label">
+                    <div class="flip_card_inner">
+
+                        <div class="card_flip">
+
+                            <div class="card_front">
+                                <img src="images/scene_2/Pendu.png" alt="Mountains_ASCII">
+                                <p class="cardTitle">Pendu</p>
+                                <p class="clickHere">click card to flip</p>
+                            </div>
+                            <div class="card_back">
+                                <p>This card is done.</p>
+                                <span><a href="pendu.html" id="pendu_a">Choisir cette carte</a></span>
+                            </div>
+
+                        </div>
+                    </div>
+                </label>
+            </div>
+
+            <div class="flip_card" style="--position: 4">
+                <input type="checkbox" id="c5" class="card_input">
+                <label for="c5" class="card_label">
+                    <div class="flip_card_inner">
+
+                        <div class="card_flip">
+
+                            <div class="card_front">
+                                <img src="images/scene_2/Tempérance.png" alt="SeaOfClouds_ASCII">
+                                <p class="cardTitle">Tempérence</p>
+                                <p class="clickHere">click card to flip</p>
+                            </div>
+                            <div class="card_back">
+                                <p>This card is done.</p>
+                                <span><a href="temperance.html">Choisir cette carte</a></span>
+                            </div>
+
+                        </div>
+                    </div>
+                </label>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="cardRoom.js"></script>
+    <script src="music.js" data-audio="son/calmMusique.mp3"></script>
+</body>
+</html>
